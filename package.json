@@ -18,7 +18,7 @@
     "cf-typegen": "wrangler types"
   },
   "dependencies": {
-    "hono": "4.13.23"
+    "hono": "4.13.26"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "1.70.2",
